@@ -197,7 +197,7 @@ LIMIT 2 OFFSET 1;
 ---
 
 ##  Video Presentation
-
+**Watch the complete project walkthrough:** [Question Answer (Google Drive)](https://drive.google.com/file/d/13pCST0bM2F7nSP5Z2OtPMJ7opnHmipzi/view?usp=sharing)
 
 
 ## 🛠️ Troubleshooting
